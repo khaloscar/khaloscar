@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<h1 align="center">Helloo I am Oscar</h1>
+
+<p align="center">
+  Engineering physics student with an interest in computational science,
+  numerical methods, simulation, and scientific programming.
+</p>
+
+<p align="center">
+  <img src="assets/lorenz.gif" alt="Lorenz attractor animation" width="720">
+</p>
